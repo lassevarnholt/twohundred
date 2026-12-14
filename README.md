@@ -52,7 +52,7 @@ The tool stops after the first successful claim.
 
    ```json
    {
-     "skin_url": "https://i.imgur.com/6YakwFC.png",
+     "skin_url": "https://i.imgur.com/test.png",
      "skin_variant": "slim",
      "discord_webhook_url": "https://discord.com/api/webhooks/..."
    }
